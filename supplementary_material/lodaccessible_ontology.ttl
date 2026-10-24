@@ -13,7 +13,7 @@
 <https://w3id.org/lodacc> a owl:Ontology ;
     dct:title "LOD Accessibility Ontology (LODAcc)";
     dct:description "An ontology to describe accessibility-related parameters and metrics for Linked Open Data datasets.";
-    dct:issued "2025-11-21"^^xsd:date ;
+    dct:issued "2026-10-24"^^xsd:date ;
     dct:creator "Authors Names" ;
     dcat:contactPoint "Authors Emails" ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
@@ -159,7 +159,7 @@ lodacc:scoringFunction a owl:DatatypeProperty ;
 
 lodacc:ImageMetadataDimension a lodacc:AccessibilityDimension ;
     rdfs:label "Image metadata" ;
-    rdfs:comment "Presence of metadata representations as an image (cf. WCAG text alternatives guidance)." ;
+    rdfs:comment "Metadata include a visual-based representations of the dataset." ;
     dqv:inCategory lodacc:PerceivableCategory ;
     lodacc:dimensionLevel "metadata" .
 
@@ -171,7 +171,7 @@ lodacc:ImageDimension a lodacc:AccessibilityDimension ;
 
 lodacc:AudioMetadataDimension a lodacc:AccessibilityDimension ;
     rdfs:label "Audio metadata" ;
-    rdfs:comment "Presence of metadata representations as an audio resource (cf. WCAG text alternatives guidance)." ;
+    rdfs:comment "Metadata include a audio-based representations of the dataset " ;
     dqv:inCategory lodacc:PerceivableCategory ;
     lodacc:dimensionLevel "metadata" .
 
@@ -183,7 +183,7 @@ lodacc:AudioDimension a lodacc:AccessibilityDimension ;
 
 lodacc:VideoMetadataDimension a lodacc:AccessibilityDimension ;
     rdfs:label "Video metadata" ;
-    rdfs:comment "Presence of metadata representations as a video (cf. WCAG text alternatives guidance)." ;
+    rdfs:comment "Metadata include a video-based representations of the dataset " ;
     dqv:inCategory lodacc:PerceivableCategory ;
     lodacc:dimensionLevel "metadata" .
 
@@ -223,7 +223,7 @@ lodacc:SPARQLExamplesDimension a lodacc:AccessibilityDimension ;
 
 lodacc:DescriptionReadabilityDimension a lodacc:AccessibilityDimension ;
     rdfs:label "Description readability" ;
-    rdfs:comment "Degree to which the dataset description uses clear, plain language to ensure broad accessibility and comprehension. Computed via Flesh Reading Easy score." ;
+    rdfs:comment "Degree to which the dataset description uses clear, plain language to ensure broad accessibility and comprehension. Computed via normalized LIX index." ;
     dqv:inCategory lodacc:UnderstandableCategory ;
     lodacc:dimensionLevel "metadata" .
 
@@ -274,12 +274,6 @@ lodacc:AlternativeAccessPointsDimension a lodacc:AccessibilityDimension ;
 lodacc:VersioningDimension a lodacc:AccessibilityDimension ;
     rdfs:label "Versioning" ;
     rdfs:comment "Explicit dataset versioning is provided to track changes over time (cf. Käfer et al. 2013)." ;
-    dqv:inCategory lodacc:RobustCategory ;
-    lodacc:dimensionLevel "metadata" .
-
-lodacc:RobotsTxtDimension a lodacc:AccessibilityDimension ;
-    rdfs:label "robots.txt" ;
-    rdfs:comment "Presence of a robots.txt reference in metadata, indicating crawling policies for automated agents." ;
     dqv:inCategory lodacc:RobustCategory ;
     lodacc:dimensionLevel "metadata" .
 
@@ -415,17 +409,17 @@ lodacc:VideoMetric a lodacc:AccessibilityMetric ;
 lodacc:MetadataLanguageMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Metadata language metric" ;
     dqv:inDimension lodacc:MetadataLanguageDimension ;
-    lodacc:scoringFunction "-1 + ( # metadata tags with lang tag / # metadata tags )." .
+    lodacc:scoringFunction "# metadata tags with lang tag / # metadata tags ." .
 
 lodacc:DataLanguageMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Data language metric" ;
     dqv:inDimension lodacc:DataLanguageDimension ;
-    lodacc:scoringFunction "- ( # triples with a string object and lang tag / # triples with a string as object )." .
+    lodacc:scoringFunction " # triples with a string object and lang tag / # triples with a string as object ." .
 
 lodacc:LabelsMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Labels metric" ;
     dqv:inDimension lodacc:LabelsDimension ;
-    lodacc:scoringFunction "-1 + ( # resources with rdfs:label / # resources )." .
+    lodacc:scoringFunction " # resources with rdfs:label / # resources ." .
 
 lodacc:ExamplesMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Examples metric" ;
@@ -435,7 +429,7 @@ lodacc:ExamplesMetric a lodacc:AccessibilityMetric ;
 lodacc:DescriptionReadabilityMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Description readability metric" ;
     dqv:inDimension lodacc:DescriptionReadabilityDimension ;
-    lodacc:scoringFunction "If Flesch Reading Ease score > 100 then 1, else if Flesch Reading Ease score <-1 then -1,  else (Flesch score / 50) - 1." .
+    lodacc:scoringFunction "min(︂ 1, max(︂ 0, (55−LIX(description))/30))" .
 
 #################################################################
 # Operable – Metrics
@@ -449,22 +443,22 @@ lodacc:ContactPersonMetric a lodacc:AccessibilityMetric ;
 lodacc:DumpSizeMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Dump size metric" ;
     dqv:inDimension lodacc:DumpSizeDimension ;
-    lodacc:scoringFunction "1 if data dump size < 500MB; 0 if size in [500MB, 4GB]; -1 if size > 4GB." .
+    lodacc:scoringFunction "1 if data dump size < 500MB; 0.5 if size in [500MB, 4GB]; 0 if size > 4GB." .
 
 lodacc:AuthenticationMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Authentication metric" ;
     dqv:inDimension lodacc:AuthenticationDimension ;
-    lodacc:scoringFunction "0 if SPARQL endpoint is freely accessible; -1 otherwise." .
+    lodacc:scoringFunction "1 if SPARQL endpoint is freely accessible; 0 otherwise." .
 
 lodacc:DumpFormatMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Dump format metric" ;
     dqv:inDimension lodacc:DumpFormatDimension ;
-    lodacc:scoringFunction "0 if dump is available in a valid RDF serialization (e.g., Turtle, JSON-LD, RDF/XML); -1 otherwise." .
+    lodacc:scoringFunction "1 if dump is available in a valid RDF serialization (e.g., Turtle, JSON-LD, RDF/XML); 0 otherwise." .
 
 lodacc:OpenLicenseMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Open license metric" ;
     dqv:inDimension lodacc:OpenLicenseDimension ;
-    lodacc:scoringFunction "1 for an open license; 0 if license is missing; -1 for a non-open license." .
+    lodacc:scoringFunction "1 for an open license; 0.5 if clearly identifiable, but not an open license; 0 missing license." .
 
 lodacc:AlternativeAccessPointsMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Alternative access points metric" ;
@@ -478,22 +472,17 @@ lodacc:AlternativeAccessPointsMetric a lodacc:AccessibilityMetric ;
 lodacc:VersioningMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Versioning metric" ;
     dqv:inDimension lodacc:VersioningDimension ;
-    lodacc:scoringFunction "0 if standard dataset versioning is provided; -1 otherwise." .
-
-lodacc:RobotsTxtMetric a lodacc:AccessibilityMetric ;
-    rdfs:label "robots.txt metric" ;
-    dqv:inDimension lodacc:RobotsTxtDimension ;
-    lodacc:scoringFunction "1 if a robots.txt reference is present; 0 otherwise." .
+    lodacc:scoringFunction "1 if standard dataset versioning is provided; 0 otherwise." .
 
 lodacc:WebpageBrokenLinkMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Webpage broken link metric" ;
     dqv:inDimension lodacc:WebpageBrokenLinkDimension ;
-    lodacc:scoringFunction "0 if the dataset webpage URL returns an HTTP status code in [200, 399]; -1 otherwise." .
+    lodacc:scoringFunction "1 if the dataset webpage URL returns an HTTP status code in [200, 399]; 0 otherwise." .
 
 lodacc:BrokenMetadataLinkRateMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Broken metadata link rate metric" ;
     dqv:inDimension lodacc:BrokenMetadataLinkRateDimension ;
-    lodacc:scoringFunction "- ( # broken metadata links / # metadata links )." .
+    lodacc:scoringFunction " ( # broken metadata links / # metadata links )." .
 
 lodacc:CanonicalIDMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Canonical identifier metric" ;
@@ -509,52 +498,52 @@ lodacc:AltMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Alt text metric" ;
     rdfs:comment "Metric computing the ratio of images with descriptive alt-text." ;
     dqv:inDimension lodacc:AltDimension ;
-    lodacc:scoringFunction "-1 + (# images with alt-text / # images)" .
+    lodacc:scoringFunction " # images with alt-text / # images" .
 
 lodacc:AudioDescriptionMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Audio description metric" ;
     rdfs:comment "Metric computing the ratio of entities with audio description." ;
     dqv:inDimension lodacc:AudioDescriptionDimension ;
-    lodacc:scoringFunction "-1 + (# entities with audio description / # entities)" .
+    lodacc:scoringFunction " # entities with audio description / # entities" .
 
 lodacc:VideoDescriptionMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Video description metric" ;
     rdfs:comment "Binary metric indicating whether at least one video with description exists." ;
     dqv:inDimension lodacc:VideoDescriptionDimension ;
-    lodacc:scoringFunction "0 if at least one described video description exists; -1 otherwise." .
+    lodacc:scoringFunction "1 if at least one described video description exists; 0 otherwise." .
 
 lodacc:SignLanguageVideoMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Sign language video metric" ;
     rdfs:comment "Metric computing the ratio of videos that include sign language interpretation." ;
     dqv:inDimension lodacc:SignLanguageVideoDimension ;
-    lodacc:scoringFunction "-1 + (# videos with sign language interpretation / # videos)" .
+    lodacc:scoringFunction "# videos with sign language interpretation / # videos" .
 
 lodacc:SignLanguageAudioMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Sign language audio metric" ;
     rdfs:comment "Metric computing the ratio of audio resources that include sign language interpretation (e.g., linked video or visual component)." ;
     dqv:inDimension lodacc:SignLanguageAudioDimension ;
-    lodacc:scoringFunction "# -1 + (audio resources with sign language interpretation / # audio resources)" .
+    lodacc:scoringFunction "# audio resources with sign language interpretation / # audio resources" .
 
 lodacc:CaptionsVideoMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Video captions metric" ;
     rdfs:comment "Metric computing the ratio of videos with synchronized captions." ;
     dqv:inDimension lodacc:CaptionsVideoDimension ;
-    lodacc:scoringFunction "-1 + (# videos with captions / # videos)" .
+    lodacc:scoringFunction "# videos with captions / # videos" .
 
 lodacc:CaptionsAudioMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Audio captions metric" ;
     rdfs:comment "Metric computing the ratio of audio resources with synchronized captions." ;
     dqv:inDimension lodacc:CaptionsAudioDimension ;
-    lodacc:scoringFunction "-1 + (# audio resources with captions / # audio resources)" .
+    lodacc:scoringFunction "# audio resources with captions / # audio resources" .
 
 lodacc:TranscriptVideoMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Video transcript metric" ;
     rdfs:comment "Metric computing the ratio of videos with an associated text transcript." ;
     dqv:inDimension lodacc:TranscriptVideoDimension ;
-    lodacc:scoringFunction "-1 + (# videos with transcript / # videos)" .
+    lodacc:scoringFunction "# videos with transcript / # videos" .
 
 lodacc:TranscriptAudioMetric a lodacc:AccessibilityMetric ;
     rdfs:label "Audio transcript metric" ;
     rdfs:comment "Metric computing the ratio of audio resources with an associated text transcript." ;
     dqv:inDimension lodacc:TranscriptAudioDimension ;
-    lodacc:scoringFunction "-1 + (# audio resources with transcript / # audio resources)" .
+    lodacc:scoringFunction "# audio resources with transcript / # audio resources" .
