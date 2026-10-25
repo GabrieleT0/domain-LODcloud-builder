@@ -6,7 +6,7 @@ This repository brings together accessibility assessment results, an analysis no
 
 **[Inspect the supplementary material](supplementary_material/)** · **[Reproduce the analysis](#reproduce-the-analysis)** · **[Explore the source code](#explore-the-source-code)**
 
-> All supplementary research artifacts are in [`supplementary_material/`](supplementary_material/). Start with the score table for a quick overview, then use the detailed results and notebook to investigate individual metrics and reproduce the figures.
+> All supplementary research artifacts are in [`supplementary_material/`](supplementary_material/).
 
 ---
 
