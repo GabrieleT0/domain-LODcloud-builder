@@ -61,7 +61,7 @@ function FairnessInfo(){
     const datasetRefresh = refreshSnapshot?.datasets?.[dataset_id];
     const displayedScores = { ...fairness_data, ...datasetRefresh?.scores };
     for (const [key, result] of Object.entries(datasetRefresh?.details || {})) {
-        displayedScores[key] = result.score;
+        displayedScores[key] = result.score ?? 0.0;
     }
     // Filter and search for accessibility table
     const [searchTerm, setSearchTerm] = useState('');
