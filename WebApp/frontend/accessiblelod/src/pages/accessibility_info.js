@@ -26,7 +26,7 @@ const auditLabels = {
     dns_failed: 'DNS lookup failed',
     timeout: 'Timed out',
     connection_failed: 'Connection failed',
-    archived_score: 'Archived measurement',
+    archived_score: 'Recorded value',
 };
 
 function AuditDetails({ record }) {
@@ -35,19 +35,11 @@ function AuditDetails({ record }) {
     let summary = auditLabels[record.status] || (httpStatus ? `HTTP ${httpStatus[1]}` : 'Unverified');
     if (typeof record.distinct_tags === 'number') summary = `${record.distinct_tags} distinct tags`;
     if (typeof record.tagged === 'number') summary = `${record.tagged} of ${record.total} tagged`;
+    if (!record.archive_details) return <span>{summary}</span>;
     return (
         <details>
             <summary>{summary}</summary>
-            <p className="mt-1 mb-1">{record.message}</p>
-            {record.shared_endpoint && (
-                <p className="mt-1 mb-1">Multiple datasets list this endpoint. The observation applies to the endpoint.</p>
-            )}
-            {record.source && /^https?:\/\//.test(record.source) && (
-                <a href={record.source} target="_blank" rel="noreferrer">Evidence source</a>
-            )}
-            {record.archive_details && (
-                <p className="mt-1 mb-0"><strong>Archived check</strong> {record.archive_details}</p>
-            )}
+            <p className="mt-1 mb-0">{record.archive_details}</p>
         </details>
     );
 }
@@ -355,7 +347,7 @@ function FairnessInfo(){
                                     <th>Category</th>
                                     <th className="text-center">Value</th>
                                     <th className="text-center">Status</th>
-                                    <th>Audit evidence</th>
+                                    <th>Details</th>
                                 </tr>
                             </thead>
                             <tbody>
