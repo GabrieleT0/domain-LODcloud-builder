@@ -1,0 +1,251 @@
+{
+  "KG_ID": "wikidata",
+  "title": "Wikidata",
+  "domain": "user_generated",
+  "sparql_endpoint": "https://query.wikidata.org/sparql",
+  "void_file": false,
+  "open_license": [
+    0.5,
+    "http://www.opendefinition.org/licenses/cc-zero"
+  ],
+  "webpage_status": [
+    0,
+    "https://www.wikidata.org/"
+  ],
+  "check_authentication": [
+    0,
+    "https://query.wikidata.org/sparql (status: 403)"
+  ],
+  "sparql_availability_evaluator": [
+    0,
+    "SPARQL endpoint status: Unavailable"
+  ],
+  "metadata_broken_links_rate": [
+    0.0,
+    "Links from search engine metadata: ['https://dumps.wikimedia.org/wikidatawiki/entities/20260826/wikidata-20260826-truthy-BETA.nt.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260826/wikidata-20260826-truthy-BETA.nt.gz', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260902/wikidata-20260902-truthy-BETA.nt.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260902/wikidata-20260902-truthy-BETA.nt.gz', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260909/wikidata-20260909-truthy-BETA.nt.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260909/wikidata-20260909-truthy-BETA.nt.gz', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260916/wikidata-20260916-truthy-BETA.nt.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260916/wikidata-20260916-truthy-BETA.nt.gz', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260828/wikidata-20260828-lexemes-BETA.nt.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260828/wikidata-20260828-lexemes-BETA.nt.gz', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260828/wikidata-20260828-lexemes-BETA.ttl.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260828/wikidata-20260828-lexemes-BETA.ttl.gz', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260904/wikidata-20260904-lexemes-BETA.nt.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260904/wikidata-20260904-lexemes-BETA.nt.gz', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260904/wikidata-20260904-lexemes-BETA.ttl.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260904/wikidata-20260904-lexemes-BETA.ttl.gz', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260911/wikidata-20260911-lexemes-BETA.nt.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260911/wikidata-20260911-lexemes-BETA.nt.gz', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260911/wikidata-20260911-lexemes-BETA.ttl.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260911/wikidata-20260911-lexemes-BETA.ttl.gz', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260918/wikidata-20260918-lexemes-BETA.nt.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260918/wikidata-20260918-lexemes-BETA.nt.gz', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260918/wikidata-20260918-lexemes-BETA.ttl.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260918/wikidata-20260918-lexemes-BETA.ttl.gz', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260831/wikidata-20260831-all-BETA.nt.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260831/wikidata-20260831-all-BETA.nt.gz', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260831/wikidata-20260831-all-BETA.ttl.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260831/wikidata-20260831-all-BETA.ttl.gz', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260907/wikidata-20260907-all-BETA.nt.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260907/wikidata-20260907-all-BETA.nt.gz', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260907/wikidata-20260907-all-BETA.ttl.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260907/wikidata-20260907-all-BETA.ttl.gz', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260914/wikidata-20260914-all-BETA.nt.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260914/wikidata-20260914-all-BETA.nt.gz', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260914/wikidata-20260914-all-BETA.ttl.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/20260914/wikidata-20260914-all-BETA.ttl.gz', 'http://www.wikidata.org/entity/Q8023', 'https://www.wikidata.org/wiki/Special:EntityData/Q8023', 'https://www.wikidata.org/wiki/Q8023', 'https://www.wikidata.org/wiki/Special:EntityData/Q8023.json', 'https://www.wikidata.org/wiki/Special:EntityData/Q8023.rdf', 'https://www.wikidata.org/wiki/Special:EntityData/Q8023.ttl', 'https://www.wikidata.org/wiki/Special:EntityData/Q8023.nt', 'https://query.wikidata.org/', 'https://dumps.wikimedia.org/wikidatawiki/entities/latest-all.ttl.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/latest-all.ttl.gz', 'https://dumps.wikimedia.org/wikidatawiki/entities/latest-truthy.nt.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/latest-truthy.nt.gz', 'https://www.wikidata.org/w/api.php', 'https://dumps.wikimedia.org/wikidatawiki/entities/', 'http://tools.wmflabs.org/wikidata-exports/rdf/index.php?content=exports.php']"
+  ],
+  "version": [
+    0,
+    "No version found"
+  ],
+  "assistive_technologies": [
+    0,
+    false
+  ],
+  "canonical_citation": [
+    0,
+    "No citation found"
+  ],
+  "contact_point": [
+    1,
+    {
+      "name": "Lucas Werkmeister",
+      "email": "wikidata@wikimedia.de"
+    }
+  ],
+  "metadata_lang": [
+    0,
+    "Error querying SPARQL endpoint: HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)"
+  ],
+  "data_lang": [
+    0,
+    "No language specified"
+  ],
+  "image": [
+    0,
+    "Error querying SPARQL endpoint"
+  ],
+  "human_redeable_labels": [
+    0,
+    "No resources found"
+  ],
+  "example": [
+    1,
+    [
+      {
+        "title": "entity node for Nelson Mandela",
+        "media_type": "application/ld+json; charset=UTF-8",
+        "description": "The canonical URI for the concept of Nelson Mandela, the South African anti-apartheid activist and later President, as represented on Wikidata. Using content negotiation, the URI redirects to different pages depending on how it is accessed; when opened in a browser, it will usually redirect to the Wikidata page for the item, showing its terms, statements and sitelinks, while other clients may be served the data in JSON or RDF formats instead.",
+        "access_url": "http://www.wikidata.org/entity/Q8023",
+        "status": "FAIL (301)"
+      },
+      {
+        "media_type": "application/ld+json; charset=UTF-8",
+        "description": "The data node for Wikidata’s concept of Nelson Mandela. In the linked data interface, this node is the subject of triples describing metadata about the entity record on Wikidata. (In the Wikidata Query Service, the data node is merged into the entity node.) This is the URI that actually implements content negotiation depending on the client’s Accept headers; the entity URI, when accessed, unconditionally redirects to this one.",
+        "status": "FAIL (403)",
+        "title": "data node for Nelson Mandela",
+        "_id": "93621ff0-ddcc-78d1-fe2a-ac2fe64f3bde",
+        "access_url": "https://www.wikidata.org/wiki/Special:EntityData/Q8023"
+      },
+      {
+        "media_type": "text/html; charset=UTF-8",
+        "description": "The Wikidata wiki page for Nelson Mandela, showing the terms, statements and sitelinks of the item. This is what the data node URI redirects to when opened in a browser, and the main way for humans to interact with the item.",
+        "status": "FAIL (403)",
+        "title": "wiki page for Nelson Mandela",
+        "_id": "1569a4e8-bfc4-bbc4-6677-73ebedf31c55",
+        "access_url": "https://www.wikidata.org/wiki/Q8023"
+      },
+      {
+        "media_type": "application/json; charset=UTF-8",
+        "description": "The Wikibase-specific representation of Wikidata’s information about Nelson Mandela in JSON format. This is what the data node URI redirects to when the client does not send any Accept headers.",
+        "status": "FAIL (403)",
+        "title": "JSON data for Nelson Mandela",
+        "_id": "428edd63-9568-1619-34f5-657bf8b8201b",
+        "access_url": "https://www.wikidata.org/wiki/Special:EntityData/Q8023.json"
+      },
+      {
+        "media_type": "application/rdf+xml; charset=UTF-8",
+        "description": "Wikidata’s data relating to the concept of Nelson Mandela, in RDF/XML format. This is what the data node URI redirects to when the client accepts the RDF/XML format.",
+        "status": "FAIL (403)",
+        "title": "RDF/XML data for Nelson Mandela",
+        "_id": "5cd69422-d48a-907e-a8aa-c47621c3f349",
+        "access_url": "https://www.wikidata.org/wiki/Special:EntityData/Q8023.rdf"
+      },
+      {
+        "media_type": "text/turtle; charset=UTF-8",
+        "description": "Wikidata’s data relating to the concept of Nelson Mandela, in Turtle format. This is what the data node URI redirects to when the client accepts the Turtle format.",
+        "status": "FAIL (403)",
+        "title": "Turtle data for Nelson Mandela",
+        "_id": "baad1fa9-3180-ab27-52da-a6a5bcc7e632",
+        "access_url": "https://www.wikidata.org/wiki/Special:EntityData/Q8023.ttl"
+      },
+      {
+        "media_type": "application/n-triples; charset=UTF-8",
+        "description": "Wikidata’s data relating to the concept of Nelson Mandela, in N-Triples format. This is what the data node URI redirects to when the client accepts the N-Triples format.",
+        "status": "FAIL (403)",
+        "title": "N-Triples data for Nelson Mandela",
+        "_id": "459b9668-e5b9-ca77-bda6-b9068d0c62ae",
+        "access_url": "https://www.wikidata.org/wiki/Special:EntityData/Q8023.nt"
+      }
+    ]
+  ],
+  "description_readability": [
+    1,
+    "Description from LOD Cloud metadata (local tokenizer fallback): free knowledge database project hosted by Wikimedia and edited by volunteers"
+  ],
+  "image_metadata": [
+    0,
+    "No image/ metadata found. Checked 12 objects: ['https://dumps.wikimedia.org/wikidatawiki/entities/latest-all.ttl.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/latest-all.ttl.gz', 'https://dumps.wikimedia.org/wikidatawiki/entities/latest-truthy.nt.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/latest-truthy.nt.gz', 'http://www.wikidata.org/entity/Q8023']"
+  ],
+  "video_meta": [
+    0,
+    "No video/ metadata found. Checked 12 objects: ['https://dumps.wikimedia.org/wikidatawiki/entities/latest-all.ttl.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/latest-all.ttl.gz', 'https://dumps.wikimedia.org/wikidatawiki/entities/latest-truthy.nt.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/latest-truthy.nt.gz', 'http://www.wikidata.org/entity/Q8023']"
+  ],
+  "video": [
+    0,
+    "Total video resources found: 0"
+  ],
+  "alt_image": [
+    0,
+    "Error fetching images: False"
+  ],
+  "audio_meta": [
+    0,
+    "No audio/ metadata found. Checked 12 objects: ['https://dumps.wikimedia.org/wikidatawiki/entities/latest-all.ttl.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/latest-all.ttl.gz', 'https://dumps.wikimedia.org/wikidatawiki/entities/latest-truthy.nt.bz2', 'https://dumps.wikimedia.org/wikidatawiki/entities/latest-truthy.nt.gz', 'http://www.wikidata.org/entity/Q8023']"
+  ],
+  "audio": [
+    0,
+    "Total audio resources found: 0"
+  ],
+  "video_description_ratio": [
+    0,
+    "No video resources found in the KG: []"
+  ],
+  "video_subtitle_ratio": [
+    0,
+    "No video resources found in the KG: []"
+  ],
+  "video_sign_language_ratio": [
+    0,
+    "No video resources found in the KG: []"
+  ],
+  "audio_description_ratio": [
+    0,
+    "No audio resources found in the KG: []"
+  ],
+  "audio_subtitle_ratio": [
+    0,
+    "No audio resources found in the KG: []"
+  ],
+  "audio_sign_language_ratio": [
+    0,
+    "No audio resources found in the KG: []"
+  ],
+  "common_format_availability": [
+    0.5,
+    [
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream",
+      "application/octet-stream"
+    ]
+  ],
+  "alternative_access_point": [
+    0,
+    {
+      "download": false,
+      "sparql_endpoint": false,
+      "api": false
+    }
+  ],
+  "dump_size": [
+    1,
+    [
+      "https://dumps.wikimedia.org/wikidatawiki/entities/latest-all.ttl.bz2",
+      "https://dumps.wikimedia.org/wikidatawiki/entities/latest-all.ttl.gz",
+      "https://dumps.wikimedia.org/wikidatawiki/entities/latest-truthy.nt.bz2",
+      "https://dumps.wikimedia.org/wikidatawiki/entities/latest-truthy.nt.gz"
+    ]
+  ],
+  "perceivable_score": 0.0,
+  "operable_score": 0.5,
+  "understandable_score": 0.4,
+  "robust_score": 0.0,
+  "accessibility_for_visually_impaired_score": 0.0,
+  "accessibility_for_deaf_hearing_score": 0,
+  "overall_score_no_special": 0.9,
+  "overall_score_with_special": 0.9,
+  "overall_score_only_special": 0.0,
+  "audit": {
+    "generated_at": "2026-12-16T11:04:27+00:00",
+    "metrics": {
+      "image": {
+        "status": "present",
+        "message": "At least one image statement was found by the presence check.",
+        "source": "https://query.wikidata.org/sparql",
+        "archive_details": "Error querying SPARQL endpoint",
+        "shared_endpoint": true
+      },
+      "audio": {
+        "status": "present",
+        "message": "At least one audio statement was found by the presence check.",
+        "source": "https://query.wikidata.org/sparql",
+        "archive_details": "Total audio resources found: 0",
+        "shared_endpoint": true
+      },
+      "video": {
+        "status": "present",
+        "message": "At least one video statement was found by the presence check.",
+        "source": "https://query.wikidata.org/sparql",
+        "archive_details": "Total video resources found: 0",
+        "shared_endpoint": true
+      },
+      "data_lang": {
+        "status": "counted",
+        "message": "75 distinct label language tags on Wikidata item Q42.",
+        "source": "https://www.wikidata.org/wiki/Special:EntityData/Q42.json",
+        "distinct_tags": 75,
+        "scope": "one_entity",
+        "archive_details": "No language specified"
+      },
+      "metadata_lang": {
+        "status": "counted",
+        "message": "517 of 606 dataset or distribution metadata triples had language tags.",
+        "source": "https://dumps.wikimedia.org/wikidatawiki/entities/dcatap.rdf",
+        "tagged": 517,
+        "total": 606,
+        "archive_details": "Error querying SPARQL endpoint: HTTP Error 429: Aggressively rate-limiting to 1 req / min - this rule was created during active wdqs outage (797a132)"
+      }
+    }
+  }
+}

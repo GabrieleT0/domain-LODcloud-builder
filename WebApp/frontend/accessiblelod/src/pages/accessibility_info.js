@@ -17,6 +17,41 @@ export const scoreNumber = value => {
     return Number.isFinite(number) ? number : null;
 };
 
+const auditLabels = {
+    present: 'Media present',
+    counted: 'Count available',
+    no_match: 'No match in audit',
+    no_matching_metadata: 'No metadata in audit',
+    no_endpoint: 'No endpoint',
+    dns_failed: 'DNS lookup failed',
+    timeout: 'Timed out',
+    connection_failed: 'Connection failed',
+    archived_score: 'Archived measurement',
+};
+
+function AuditDetails({ record }) {
+    if (!record) return <span className="text-muted">—</span>;
+    const httpStatus = /^http_(\d+)$/.exec(record.status);
+    let summary = auditLabels[record.status] || (httpStatus ? `HTTP ${httpStatus[1]}` : 'Unverified');
+    if (typeof record.distinct_tags === 'number') summary = `${record.distinct_tags} distinct tags`;
+    if (typeof record.tagged === 'number') summary = `${record.tagged} of ${record.total} tagged`;
+    return (
+        <details>
+            <summary>{summary}</summary>
+            <p className="mt-1 mb-1">{record.message}</p>
+            {record.shared_endpoint && (
+                <p className="mt-1 mb-1">Multiple datasets list this endpoint. The observation applies to the endpoint.</p>
+            )}
+            {record.source && /^https?:\/\//.test(record.source) && (
+                <a href={record.source} target="_blank" rel="noreferrer">Evidence source</a>
+            )}
+            {record.archive_details && (
+                <p className="mt-1 mb-0"><strong>Archived check</strong> {record.archive_details}</p>
+            )}
+        </details>
+    );
+}
+
 function FairnessInfo(){
     const location = useLocation();
     const queryParams = new URLSearchParams(location.search);
@@ -28,6 +63,17 @@ function FairnessInfo(){
     const [metadataLoading, setMetadataLoading] = useState(true);
     const [scoresError, setScoresError] = useState(null);
     const [metadataError, setMetadataError] = useState(null);
+    const [auditSnapshot, setAuditSnapshot] = useState(null);
+
+    useEffect(() => {
+        const controller = new AbortController();
+        fetch(`${process.env.PUBLIC_URL}/accessibility-audit.json`, { signal: controller.signal })
+            .then(response => response.ok ? response.json() : null)
+            .then(snapshot => { if (!controller.signal.aborted) setAuditSnapshot(snapshot); })
+            .catch(() => {});
+        return () => controller.abort();
+    }, []);
+    const datasetAudit = auditSnapshot?.datasets?.[dataset_id];
     // Filter and search for accessibility table
     const [searchTerm, setSearchTerm] = useState('');
     const [categoryFilter, setCategoryFilter] = useState('all');
@@ -115,7 +161,7 @@ function FairnessInfo(){
         return <span>{value}</span>;
     };
 
-    const accessibilityMetrics = getAccessibilityMetrics(fairness_data)
+    const accessibilityMetrics = getAccessibilityMetrics(fairness_data, datasetAudit)
         .filter(metric => {
             const matchesSearch = metric.label.toLowerCase().includes(searchTerm.toLowerCase());
             const matchesCategory = categoryFilter === 'all' || metric.category === categoryFilter;
@@ -296,14 +342,20 @@ function FairnessInfo(){
                     </Row>
 
 
+                    {datasetAudit && (
+                        <p className="small text-muted mb-2">
+                            Audit evidence collected {auditSnapshot.generated_at.slice(0, 10)}. Scores reflect the archived assessment.
+                        </p>
+                    )}
                     <div className="table-responsive">
                         <Table hover bordered className="mb-0 align-middle">
                             <thead className="table-dark">
                                 <tr>
-                                    <th style={{ width: '35%' }}>Dimension</th>
-                                    <th style={{ width: '25%' }}>Category</th>
-                                    <th style={{ width: '20%' }} className="text-center">Value</th>
-                                    <th style={{ width: '15%' }} className="text-center">Status</th>
+                                    <th>Dimension</th>
+                                    <th>Category</th>
+                                    <th className="text-center">Value</th>
+                                    <th className="text-center">Status</th>
+                                    <th>Audit evidence</th>
                                 </tr>
                             </thead>
                             <tbody>
@@ -342,11 +394,12 @@ function FairnessInfo(){
                                                     <span className="badge bg-secondary">—</span>
                                                 )}
                                             </td>
+                                            <td><AuditDetails record={metric.audit} /></td>
                                         </tr>
                                     ))
                                 ) : (
                                     <tr>
-                                        <td colSpan="4" className="text-center text-muted py-4">
+                                        <td colSpan="5" className="text-center text-muted py-4">
                                             No metrics found matching your criteria
                                         </td>
                                     </tr>

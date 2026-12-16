@@ -41,11 +41,12 @@ const dimensionScore = value => {
   return Number.isFinite(number) && number >= 0 && number <= 1 ? number : null;
 };
 
-export const getAccessibilityMetrics = (scores = {}) => accessibilityTables.flatMap(table =>
+export const getAccessibilityMetrics = (scores = {}, audit = {}) => accessibilityTables.flatMap(table =>
   table.groups.flatMap(group => group.rows.map(row => ({
     key: row.name,
     label: row.name,
     category: group.name,
     value: dimensionScore(scores[metricKeys[row.name]]),
+    audit: audit[metricKeys[row.name]],
   })))
 );
