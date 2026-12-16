@@ -27,6 +27,8 @@ const auditLabels = {
     timeout: 'Timed out',
     connection_failed: 'Connection failed',
     archived_score: 'Recorded value',
+    refreshed: 'Recalculated',
+    unverified: 'Unverified',
 };
 
 function AuditDetails({ record }) {
@@ -35,11 +37,36 @@ function AuditDetails({ record }) {
     let summary = auditLabels[record.status] || (httpStatus ? `HTTP ${httpStatus[1]}` : 'Unverified');
     if (typeof record.distinct_tags === 'number') summary = `${record.distinct_tags} distinct tags`;
     if (typeof record.tagged === 'number') summary = `${record.tagged} of ${record.total} tagged`;
-    if (!record.archive_details) return <span>{summary}</span>;
+    const refreshed = record.status === 'refreshed' || record.status === 'unverified';
+    if (refreshed && typeof record.raw_count === 'number' && record.total != null) {
+        summary = `${record.raw_count} of ${record.total}` + (record.status === 'unverified' ? ' (incomplete)' : '');
+    }
+    if (!record.archive_details && !record.message) return <span>{summary}</span>;
     return (
         <details>
             <summary>{summary}</summary>
-            <p className="mt-1 mb-0">{record.archive_details}</p>
+            {refreshed && <p className="mt-1 mb-1">{record.message}</p>}
+            {record.status === 'unverified' && record.previousPresence && (
+                <p className="mt-1 mb-1">A previous presence check confirmed this media type.</p>
+            )}
+            {refreshed && record.source && /^https?:\/\//.test(record.source) && (
+                <a href={record.source} target="_blank" rel="noreferrer">Evidence source</a>
+            )}
+            {refreshed && record.shared_endpoint && (
+                <p className="mt-1 mb-1">Multiple datasets list this SPARQL endpoint.</p>
+            )}
+            {record.files?.length > 0 && (
+                <ul className="mt-1 mb-1">
+                    {record.files.map(file => (
+                        <li key={file.source}>{file.bytes.toLocaleString()} bytes
+                            {' '}<a href={file.source} target="_blank" rel="noreferrer">Dump file</a>
+                        </li>
+                    ))}
+                </ul>
+            )}
+            {record.archive_details && (
+                <p className="mt-1 mb-0">{refreshed && <strong>Archived check </strong>}{record.archive_details}</p>
+            )}
         </details>
     );
 }
@@ -56,6 +83,7 @@ function FairnessInfo(){
     const [scoresError, setScoresError] = useState(null);
     const [metadataError, setMetadataError] = useState(null);
     const [auditSnapshot, setAuditSnapshot] = useState(null);
+    const [refreshSnapshot, setRefreshSnapshot] = useState(null);
 
     useEffect(() => {
         const controller = new AbortController();
@@ -63,9 +91,15 @@ function FairnessInfo(){
             .then(response => response.ok ? response.json() : null)
             .then(snapshot => { if (!controller.signal.aborted) setAuditSnapshot(snapshot); })
             .catch(() => {});
+        fetch(`${process.env.PUBLIC_URL}/accessibility-refresh.json`, { signal: controller.signal })
+            .then(response => response.ok ? response.json() : null)
+            .then(snapshot => { if (!controller.signal.aborted) setRefreshSnapshot(snapshot); })
+            .catch(() => {});
         return () => controller.abort();
     }, []);
     const datasetAudit = auditSnapshot?.datasets?.[dataset_id];
+    const datasetRefresh = refreshSnapshot?.datasets?.[dataset_id];
+    const displayedScores = { ...fairness_data, ...datasetRefresh?.scores };
     // Filter and search for accessibility table
     const [searchTerm, setSearchTerm] = useState('');
     const [categoryFilter, setCategoryFilter] = useState('all');
@@ -118,11 +152,11 @@ function FairnessInfo(){
         return () => { active = false; controller.abort(); };
     }, [dataset_id]);
 
-    const overallRaw = scoreNumber(fairness_data.overall_score_with_special ?? fairness_data.sum_overall);
+    const overallRaw = scoreNumber(displayedScores.overall_score_with_special ?? displayedScores.sum_overall);
     const overallScore = overallRaw == null ? null : Math.max(0, Math.min(1, overallRaw / 6));
     const f_chart_categories = ['Operable', 'Understandable', 'Robust', 'Perceivable'];
     const f_values = f_chart_categories.map(category => scoreNumber(
-        fairness_data[`${category.toLowerCase()}_score`] ?? fairness_data[category.toLowerCase()]
+        displayedScores[`${category.toLowerCase()}_score`] ?? displayedScores[category.toLowerCase()]
     ));
     const radarReady = f_values.some(value => value != null);
 
@@ -153,7 +187,14 @@ function FairnessInfo(){
         return <span>{value}</span>;
     };
 
-    const accessibilityMetrics = getAccessibilityMetrics(fairness_data, datasetAudit)
+    const displayedDetails = { ...datasetAudit };
+    for (const [key, details] of Object.entries(datasetRefresh?.details || {})) {
+        displayedDetails[key] = {
+            ...details,
+            previousPresence: details.present !== true && datasetAudit?.[key]?.status === 'present',
+        };
+    }
+    const accessibilityMetrics = getAccessibilityMetrics(displayedScores, displayedDetails)
         .filter(metric => {
             const matchesSearch = metric.label.toLowerCase().includes(searchTerm.toLowerCase());
             const matchesCategory = categoryFilter === 'all' || metric.category === categoryFilter;
@@ -334,7 +375,12 @@ function FairnessInfo(){
                     </Row>
 
 
-                    {datasetAudit && (
+                    {datasetRefresh ? (
+                        <p className="small text-muted mb-2">
+                            Selected metrics refreshed {datasetRefresh.collected_at.slice(0, 10)}. The Details column shows raw results
+                            and probe errors. Inconclusive checks display the archived score.
+                        </p>
+                    ) : datasetAudit && (
                         <p className="small text-muted mb-2">
                             Audit evidence collected {auditSnapshot.generated_at.slice(0, 10)}. Scores reflect the archived assessment.
                         </p>
