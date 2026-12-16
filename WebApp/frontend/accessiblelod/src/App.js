@@ -17,9 +17,9 @@ const GA_ID = process.env.REACT_APP_GA_ID
 const isMobile = /Mobi|Android/i.test(navigator.userAgent);
 
 function App() {
-  ReactGA.initialize(GA_ID);
-  
   useEffect(() => {
+    if (!GA_ID) return;
+    ReactGA.initialize(GA_ID);
     ReactGA.send({ hitType: "pageview", page: window.location.pathname });
   }, []);
   
