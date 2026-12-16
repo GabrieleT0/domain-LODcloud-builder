@@ -19,7 +19,22 @@ export const scoreNumber = value => {
 
 function AuditDetails({ record }) {
     if (!record?.message) return <span className="text-muted">—</span>;
-    return <span>{record.message}</span>;
+    return (
+        <details>
+            <summary>Show details</summary>
+            <p className="mt-2 mb-1">{record.message}</p>
+            {record.links?.length > 0 && (
+                <ul className="mb-1">
+                    {record.links.filter(link => /^https?:\/\//i.test(link.url)).map(link => (
+                        <li key={`${link.method}-${link.url}`}>
+                            {link.method}{' '}
+                            <a href={link.url} target="_blank" rel="noreferrer">{link.url}</a>
+                        </li>
+                    ))}
+                </ul>
+            )}
+        </details>
+    );
 }
 
 function FairnessInfo(){
