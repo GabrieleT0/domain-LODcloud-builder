@@ -39,3 +39,9 @@ if (fs.existsSync(datasetsPath) && fs.existsSync(scoresPath)) {
 } else if (!fs.existsSync(destination)) {
     throw new Error('No backend dataset snapshot or packaged cloud fallback available');
 }
+
+const refreshPath = new URL('../public/accessibility-refresh.json', import.meta.url);
+const refreshDestination = new URL('../src/data/accessibility_refresh.json', import.meta.url);
+if (fs.existsSync(refreshPath)) {
+    fs.copyFileSync(refreshPath, refreshDestination);
+}

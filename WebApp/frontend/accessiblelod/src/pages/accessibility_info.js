@@ -10,6 +10,7 @@ import Navbar from '../components/navbar';
 import { accessibilityTables } from '../data/accessibility_tables';
 import { getAccessibilityMetrics } from '../data/accessibility_metrics';
 import accessibilityScores from '../data/accessibility_scores.json';
+import refreshSnapshot from '../data/accessibility_refresh.json';
 
 export const scoreNumber = value => {
     if (value == null || String(value).trim() === '') return null;
@@ -48,16 +49,6 @@ function FairnessInfo(){
     const [metadataLoading, setMetadataLoading] = useState(true);
     const [scoresError, setScoresError] = useState(null);
     const [metadataError, setMetadataError] = useState(null);
-    const [refreshSnapshot, setRefreshSnapshot] = useState(null);
-
-    useEffect(() => {
-        const controller = new AbortController();
-        fetch(`${process.env.PUBLIC_URL}/accessibility-refresh.json`, { signal: controller.signal })
-            .then(response => response.ok ? response.json() : null)
-            .then(snapshot => { if (!controller.signal.aborted) setRefreshSnapshot(snapshot); })
-            .catch(() => {});
-        return () => controller.abort();
-    }, []);
     const datasetRefresh = refreshSnapshot?.datasets?.[dataset_id];
     const displayedScores = { ...fairness_data, ...datasetRefresh?.scores };
     for (const [key, result] of Object.entries(datasetRefresh?.details || {})) {
