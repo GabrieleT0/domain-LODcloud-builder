@@ -41,14 +41,11 @@ function AuditDetails({ record }) {
     if (refreshed && typeof record.raw_count === 'number' && record.total != null) {
         summary = `${record.raw_count} of ${record.total}` + (record.status === 'unverified' ? ' (incomplete)' : '');
     }
-    if (!record.archive_details && !record.message) return <span>{summary}</span>;
+    if (!refreshed || !record.message) return <span className="text-muted">—</span>;
     return (
         <details>
             <summary>{summary}</summary>
             {refreshed && <p className="mt-1 mb-1">{record.message}</p>}
-            {record.status === 'unverified' && record.previousPresence && (
-                <p className="mt-1 mb-1">A previous presence check confirmed this media type.</p>
-            )}
             {refreshed && record.source && /^https?:\/\//.test(record.source) && (
                 <a href={record.source} target="_blank" rel="noreferrer">Evidence source</a>
             )}
@@ -63,9 +60,6 @@ function AuditDetails({ record }) {
                         </li>
                     ))}
                 </ul>
-            )}
-            {record.archive_details && (
-                <p className="mt-1 mb-0">{refreshed && <strong>Archived check </strong>}{record.archive_details}</p>
             )}
         </details>
     );
