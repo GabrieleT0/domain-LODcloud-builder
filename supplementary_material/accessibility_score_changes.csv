@@ -1,0 +1,409 @@
+dataset_id,metric,original_score,new_score,assessment_status,details
+cz-nkod,metadata_lang,0.24,0.0,unverified,Metadata-language check could not verify a result. certificate_error.
+cz-nkod,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. certificate_error.
+dbpedia-ja,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+SDG,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+European_Patent_Information,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_400.
+European_Patent_Information,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+opendataec,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+upper-ontology,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 3 of 4 candidate links. Probe errors include dns_failed.
+xlid-lexica,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include timeout.
+ceo,image,0.0,0.010584808872062493,refreshed,94605 resources with image out of 8937809 resources.
+ceo,data_lang,0.0,1.0,refreshed,3 distinct tagged languages from 100 sampled labels.
+ceo,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+umbel,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+biografiasyvidas,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 1 of 1 candidate links.
+ChimanMaru_Entrepreneur,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 1 of 1 candidate links.
+whisky-circle-info,image_metadata,0.0,1.0,refreshed,"Found 1 image resources in dataset metadata. Checked 1 of 3 candidate links. Probe errors include dns_failed, http_406."
+agrovoc,data_lang,0.0,1.0,refreshed,6 distinct tagged languages from 100 sampled labels.
+agrovoc,alternative_access_point,0.0,1.0,refreshed,"2 access methods verified. Confirmed methods are SPARQL, download."
+micro-coronavirus,data_lang,0.0,1.0,refreshed,1 distinct tagged languages from 100 sampled labels.
+snik,data_lang,1.0,0.0,unverified,Data-language check could not verify a result. connection_failed.
+snik,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include No authoritative file size.
+snik,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. connection_failed.
+n-lex-as-linked-data,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. http_404.
+LatinWordnetLiLa,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, http_404."
+LatinWordnetLiLa,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+https:raw.githubusercontent.comGVogelerbookkeepingmasterbookkeeping.ttl,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+dbpedia-fr,data_lang,0.0,1.0,refreshed,11 distinct tagged languages from 100 sampled labels.
+dbpedia-fr,metadata_lang,0.0,0.01,refreshed,91 of 9010 metadata triples had language tags.
+dbpedia-fr,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+dbpedia-fr,alternative_access_point,0.0,1.0,refreshed,"2 access methods verified. Confirmed methods are SPARQL, download."
+cht,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 11 listed dumps. Unverified sizes include No authoritative file size.
+cht,alternative_access_point,0.0,1.0,refreshed,"2 access methods verified. Confirmed methods are SPARQL, download."
+smartlink,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+corporate-body,image_metadata,0.0,1.0,refreshed,"Found 1 image resources in dataset metadata. Checked 26 of 27 candidate links. Probe errors include Metadata query reached its limit of 25 links, http_404."
+corporate-body,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+Querolus,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, http_404."
+Querolus,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+issa-agritrop,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+Tesla_Deaths,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+PREJUST4WOMAN_PROJECT,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 4 listed dumps. Unverified sizes include HTML response for a dump URL.
+PREJUST4WOMAN_PROJECT,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+nobelprizes,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+nobelprizes,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+Generalized_Super_Ontology,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+fu-berlin-drugbank,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include connection_failed.
+clean-energy-data-reegle,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+clean-energy-data-reegle,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. unexpected_response.
+oceandrilling-janusamp,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+ASCDC-CTS-TV-Programs,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 2 listed dumps. Unverified sizes include http_403.
+Vehicule_Autonome,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+inaudio.org,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+ASCDC-NMMBA-Fish-Otoliths,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 2 listed dumps. Unverified sizes include http_403.
+shoah-victims-names,data_lang,1.0,0.0,unverified,2 distinct tagged languages from 100 sampled labels. The endpoint is shared and this observation cannot be attributed to this dataset.
+IGVLL,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, http_404."
+IGVLL,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+0080-3626,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 6 listed dumps. Unverified sizes include HTML response for a dump URL, UnicodeError, dns_failed."
+eu-who-is-who,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include timeout.
+anno,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 8 of 8 candidate links.
+Qualité_de_l'air,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+ASCDC-DQOT,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 2 listed dumps. Unverified sizes include http_403.
+auditsocials-glossary,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 2 of 3 candidate links. Probe errors include http_404.
+oceandrilling-forams,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+lak-dataset,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+https:w3id.orgdefNyOnLegal#,data_lang,0.0,1.0,refreshed,14 distinct tagged languages from 100 sampled labels.
+https:w3id.orgdefNyOnLegal#,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+Earthquake,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+imagery_bailingniao,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include connection_failed.
+TP-data,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+VelezIndexTotiusArtis,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, http_404."
+VelezIndexTotiusArtis,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+GACS,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+billion_triples_challenge_dataset_2010,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include timeout.
+AVsOnto,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL.
+LASLA,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, http_404."
+LASLA,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+CoLChina_sp2000,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+Bacevicius.lt,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 1 of 1 candidate links.
+im@sparql,image,0.0,7.167944950182782e-05,refreshed,1 resources with image out of 13951 resources.
+im@sparql,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 2 of 2 candidate links.
+im@sparql,data_lang,0.0,1.0,refreshed,1 distinct tagged languages from 62 sampled labels.
+im@sparql,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+im@sparql,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+Anime,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+data-open-ac-uk,image,0.0,0.018805153032739757,refreshed,18054 resources with image out of 960056 resources.
+publications_office_authority_tables,image_metadata,0.0,1.0,refreshed,"Found 1 image resources in dataset metadata. Checked 30 of 31 candidate links. Probe errors include Metadata query reached its limit of 25 links, timeout."
+publications_office_authority_tables,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+God_,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_503.
+nomisma_org,image_metadata,0.0,1.0,refreshed,"Found 1 image resources in dataset metadata. Checked 5 of 6 candidate links. Probe errors include timeout, unexpected_response."
+nomisma_org,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 3 listed dumps. Unverified sizes include No authoritative file size, timeout."
+nomisma_org,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. unexpected_response.
+artxscienceinternational-wikidata,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 2 of 2 candidate links.
+artxscienceinternational-wikidata,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include No authoritative file size.
+artxscienceinternational-wikidata,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+artxscienceinternational-wikidata,alternative_access_point,0.0,1.0,refreshed,"2 access methods verified. Confirmed methods are SPARQL, download."
+eu-agencies-bodies,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. http_404.
+eur-lex-rdf,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. http_404.
+ecco-tcp-linked-data,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+gesis-thesoz,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. http_404.
+ASCDC_-_DNB,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_403.
+ufo,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include No authoritative file size.
+IndexThomisticusTreebank,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, http_404."
+IndexThomisticusTreebank,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+utpl-lod,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+billion_triples_challenge_dataset2008,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include too_many_redirects.
+http:rdf.naturallexicon.orgzhontCedict,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL.
+LewisShort,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, http_404."
+LewisShort,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+Suface_Forestière_Mondiale_1990-2016,image,0.0037313432835820895,0.0002939320945170911,refreshed,82 resources with image out of 278976 resources.
+Suface_Forestière_Mondiale_1990-2016,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 5 listed dumps. Unverified sizes include No authoritative file size.
+ecb-statistics-linked-data,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. http_404.
+sandre,data_lang,1.0,0.0,unverified,Data-language check could not verify a result. dns_failed.
+sandre,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. dns_failed.
+radatana,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+ASCDC-Linked-Taiwan-Artists,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 2 listed dumps. Unverified sizes include http_403.
+yso,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 2 listed dumps. Unverified sizes include http_403.
+hongse,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+oceandrilling-janus,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+zhishi-me,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. unexpected_response.
+ispra-lod-place,data_lang,1.0,0.0,unverified,2 distinct tagged languages from 100 sampled labels. The endpoint is shared and this observation cannot be attributed to this dataset.
+ispra-lod-place,metadata_lang,0.29,0.0,unverified,1304 of 4461 metadata triples had language tags. The endpoint is shared and this observation cannot be attributed to this dataset.
+ispra-lod-place,dump_size,0.0,1.0,refreshed,"Verified sizes for 12 of 17 listed dumps. Smallest verified file is 371 bytes (0.00 GiB). Unverified sizes include HTML response for a dump URL, http_404."
+ispra-lod-place,alternative_access_point,0.0,1.0,refreshed,"2 access methods verified. Confirmed methods are SPARQL, download."
+asjp,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include timeout.
+GTS,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 3 listed dumps. Unverified sizes include No authoritative file size, http_404."
+GTS,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+country-authority-list,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 27 of 27 candidate links. Probe errors include Metadata query reached its limit of 25 links.
+country-authority-list,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+Bioportal,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+data-persee-fr,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 8 of 8 candidate links.
+data-persee-fr,data_lang,0.0,1.0,refreshed,2 distinct tagged languages from 100 sampled labels.
+yahoo_geoplanet,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+doi,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+LemmaBank,image_metadata,0.0,1.0,refreshed,"Found 1 image resources in dataset metadata. Checked 15 of 29 candidate links. Probe errors include Metadata query reached its limit of 25 links, http_404, http_429, http_502, http_503, timeout, too_many_redirects."
+LemmaBank,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, http_404."
+LemmaBank,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+bulgarian_admissions_to_correctional_facilities,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 3 listed dumps. Unverified sizes include HTML response for a dump URL, connection_failed."
+CPC,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_400.
+CPC,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+makg,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+http:www.RAG.comgameonto#,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+iserve,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+fu-berlin-dailymed,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include connection_failed.
+myontologytest,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+myontologytest,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+11,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+googleart-wrapper,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+socialsemweb-thesaurus,image,0.016733459888912325,0.009210433804401322,refreshed,131 resources with image out of 14223 resources.
+socialsemweb-thesaurus,video,0.0,7.030865499542994e-05,refreshed,1 resources with video out of 14223 resources.
+socialsemweb-thesaurus,alternative_access_point,0.0,1.0,refreshed,"2 access methods verified. Confirmed methods are SPARQL, download."
+ROSHANI,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+http:cultural-opposition.eu,image_metadata,0.0,1.0,refreshed,"Found 1 image resources in dataset metadata. Checked 1 of 2 candidate links. Probe errors include ParseError, http_404."
+http:cultural-opposition.eu,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+http:cultural-opposition.eu,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+wiktionary-dbpedia-org,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+https:orcid.org0000-0002-6194-9354,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+data-szepmuveszeti-hu,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 2 listed dumps. Unverified sizes include http_404.
+agris,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include timeout.
+Driggu,dump_size,0.5,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+NoiPA,metadata_lang,0.29,0.0,unverified,Metadata-language check could not verify a result. unexpected_response.
+NoiPA,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. unexpected_response.
+un-hazardous-numbers,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+CorpusFibonacci,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, http_404."
+CorpusFibonacci,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+ASCDC-AS-TFD-Fish-Species,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 2 listed dumps. Unverified sizes include http_403.
+PFRPPH,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+PFRPPH,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+SocialRoles,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+http:www.semanticweb.orgambrishontologies202010untitled-ontology-24,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+yso-paikat,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_403.
+LatinAffectus,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, http_404."
+LatinAffectus,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+pdev-lemon,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+oceandrilling-codices,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+msc,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. unexpected_response.
+getty-tgn,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. http_400.
+WHOnto,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include too_many_redirects.
+WHOnto,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. too_many_redirects.
+oceandrilling-ldeo,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+aragodbpedia,metadata_lang,0.08,0.0,unverified,Metadata-language check could not verify a result. timeout.
+aragodbpedia,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. timeout.
+esislearning,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+Location_Ontology,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+A1,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+premon,image_metadata,0.0,1.0,refreshed,"Found 1 image resources in dataset metadata. Checked 4 of 8 candidate links. Probe errors include connection_failed, http_404, too_many_redirects."
+premon,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+fu-berlin-diseasome,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include connection_failed.
+nextprot,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+trackloaded,image_metadata,0.0,1.0,refreshed,"Found 1 image resources in dataset metadata. Checked 8 of 9 candidate links. Probe errors include http_400, http_404."
+wordlift-io-blog-en,image_metadata,0.0,1.0,refreshed,"Found 1 image resources in dataset metadata. Checked 1 of 3 candidate links. Probe errors include dns_failed, http_406."
+abc,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+abc,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. timeout.
+PFKHS,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+PFKHS,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+DanteLatinLoanwords,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, http_404."
+DanteLatinLoanwords,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+dbnary,data_lang,0.0,1.0,refreshed,1 distinct tagged languages from 100 sampled labels.
+allie-abbreviation-and-long-form-database-in-life-science,data_lang,0.0,1.0,refreshed,1 distinct tagged languages from 100 sampled labels.
+Biop,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+Biop,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+fu-berlin-medicare,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include connection_failed.
+linked-logainm,data_lang,1.0,0.0,unverified,Data-language check could not verify a result. timeout.
+linked-logainm,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. timeout.
+HealthCare_Ontology,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_403.
+HealthCare_Ontology,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+LPIS_(Poland),metadata_lang,0.12,0.0,unverified,Metadata-language check could not verify a result. dns_failed. The endpoint is shared and this observation cannot be attributed to this dataset.
+LPIS_(Poland),check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. dns_failed.
+"Kumar,_Gireesh__and_Singh,_Anand",dump_size,1.0,0.0,unverified,Verified sizes for 0 of 2 listed dumps. Unverified sizes include http_403.
+ASCDC-Qing-Secret-Societies,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, http_403."
+renewable_energy_generators,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+linked-hypernyms,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 3 listed dumps. Unverified sizes include HTML response for a dump URL.
+english-heritage-periods-list,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. connection_failed.
+Latin_Vallex2.0,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, http_404."
+Latin_Vallex2.0,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+KG:Course_Submission,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+babelnet,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+acorn-sat,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+sztaki-lod,data_lang,0.0,1.0,refreshed,1 distinct tagged languages from 100 sampled labels.
+Swift,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 2 listed dumps. Unverified sizes include http_503.
+Nordine_Bittich,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+ASCDC-IHP-WCD,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 2 listed dumps. Unverified sizes include http_403.
+LucaniPharsalia,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, http_404."
+LucaniPharsalia,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+b3kat,data_lang,0.0,1.0,refreshed,1 distinct tagged languages from 100 sampled labels.
+b3kat,dump_size,1.0,0.0,refreshed,Verified sizes for 0 of 0 listed dumps.
+b3kat,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+BibSonomy,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 2 of 3 candidate links. Probe errors include http_503.
+stone-tech-square-data,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 1 of 3 candidate links. Probe errors include http_500.
+salzburgerland-com-en,image_metadata,0.0,1.0,refreshed,"Found 1 image resources in dataset metadata. Checked 1 of 3 candidate links. Probe errors include dns_failed, http_406."
+NCMICOVID-19,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+glottolog,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+meducator,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+iconology-dataset,data_lang,1.0,0.0,unverified,Data-language check could not verify a result. ParseError.
+iconology-dataset,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+iconology-dataset,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+iconology-dataset,alternative_access_point,1.0,0.0,unverified,0 access methods verified. Confirmed methods are none.
+muziekweb,image_metadata,0.0,1.0,refreshed,"Found 1 image resources in dataset metadata. Checked 7 of 12 candidate links. Probe errors include http_404, timeout."
+warsampo,dump_size,0.0,1.0,refreshed,"Verified sizes for 1 of 2 listed dumps. Smallest verified file is 48,755,820 bytes (0.05 GiB). Unverified sizes include too_many_redirects."
+warsampo,alternative_access_point,0.0,1.0,refreshed,"2 access methods verified. Confirmed methods are SPARQL, download."
+AntiqueCarsCollection,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_530.
+reload,data_lang,1.0,0.0,unverified,2 distinct tagged languages from 100 sampled labels. The endpoint is shared and this observation cannot be attributed to this dataset.
+wordlift-io-blog-it,image_metadata,0.0,1.0,refreshed,"Found 1 image resources in dataset metadata. Checked 1 of 3 candidate links. Probe errors include dns_failed, http_406."
+slod,image,0.0,0.005802075672141865,refreshed,426 resources with image out of 73422 resources.
+slod,audio,0.0,0.00013619895943994988,refreshed,10 resources with audio out of 73422 resources.
+slod,data_lang,0.0,1.0,refreshed,1 distinct tagged languages from 100 sampled labels.
+slod,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+ww1lod,alternative_access_point,0.0,1.0,refreshed,"2 access methods verified. Confirmed methods are SPARQL, read API."
+salzburgerland-com-it,image_metadata,0.0,1.0,refreshed,"Found 1 image resources in dataset metadata. Checked 1 of 3 candidate links. Probe errors include dns_failed, http_404."
+Terrorist_attack,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+LPIS_Czech_Republic,metadata_lang,0.12,0.0,unverified,Metadata-language check could not verify a result. dns_failed. The endpoint is shared and this observation cannot be attributed to this dataset.
+LPIS_Czech_Republic,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. dns_failed.
+pali-english-lexicon,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+europeana-lod-v1,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 23 listed dumps. Unverified sizes include http_404.
+phoible,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+ei2a,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 1 of 5 candidate links. Probe errors include timeout.
+ei2a,metadata_lang,0.08,0.0,unverified,Metadata-language check could not verify a result. timeout.
+ei2a,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. timeout.
+lcsh,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+eurovoc,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 27 of 27 candidate links. Probe errors include Metadata query reached its limit of 25 links.
+eurovoc,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+LARK,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include connection_failed, timeout."
+bricklink,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_401.
+bricklink,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+Inztrow,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL.
+language-authority-list,image_metadata,0.0,1.0,refreshed,"Found 1 image resources in dataset metadata. Checked 26 of 27 candidate links. Probe errors include Metadata query reached its limit of 25 links, http_404."
+language-authority-list,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+CompHistSem,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, http_404."
+CompHistSem,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+UDante,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, http_404."
+UDante,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+CaLiGraph,image_metadata,0.0,1.0,refreshed,"Found 1 image resources in dataset metadata. Checked 5 of 8 candidate links. Probe errors include timeout, too_many_redirects."
+linkedspending,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include connection_failed.
+salzburgerland-com-de,image_metadata,0.0,1.0,refreshed,"Found 1 image resources in dataset metadata. Checked 1 of 3 candidate links. Probe errors include dns_failed, http_404."
+ASCDC_-_CCP_Archive,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 2 listed dumps. Unverified sizes include http_403.
+nom,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+baixue_imagery,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+GTS-ont,dump_size,0.5,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_403.
+beneficiaries-of-the-european-commission,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. http_404.
+IHE,data_lang,1.0,0.0,unverified,Data-language check could not verify a result. connection_failed.
+IHE,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. connection_failed.
+serendipity,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+PrinParLat,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, http_404."
+PrinParLat,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+caligraph,image_metadata,0.0,1.0,refreshed,"Found 1 image resources in dataset metadata. Checked 8 of 11 candidate links. Probe errors include timeout, too_many_redirects."
+caligraph,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+woodtrick,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 2 of 2 candidate links.
+spanish-linguistic-datasets,data_lang,0.0,1.0,refreshed,1 distinct tagged languages from 55 sampled labels.
+CLaSSES,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, http_404."
+CLaSSES,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+dbtropes,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_502.
+WordFormationLatin,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, http_404."
+WordFormationLatin,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+ASCDC-CRB,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 2 listed dumps. Unverified sizes include http_403.
+ASCDC-NMMBA-Aquatic-Animals-in-Taiwan,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 2 listed dumps. Unverified sizes include http_403.
+southampton-ac-uk-apps,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. unexpected_response.
+jp-cos,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_503.
+nvs,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. timeout.
+Earthquake_case,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+Earthquake_case,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+ISSN:_0080-3626,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+orlando-womens-writing-linked-open-data-set,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include timeout.
+dblp-kg,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 9 of 9 candidate links.
+dblp-kg,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+dblp-kg,alternative_access_point,0.0,1.0,refreshed,"2 access methods verified. Confirmed methods are SPARQL, download."
+ISSN:_0080-3626.,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+bag,image_metadata,0.0,1.0,refreshed,"Found 1 image resources in dataset metadata. Checked 1 of 3 candidate links. Probe errors include dns_failed, http_404."
+muninn-world-war-i,data_lang,1.0,0.0,unverified,Data-language check could not verify a result. http_503.
+muninn-world-war-i,metadata_lang,0.02,0.0,unverified,Metadata-language check could not verify a result. http_503.
+muninn-world-war-i,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. http_503.
+ldt@library,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 3 listed dumps. Unverified sizes include http_403.
+ldt@library,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+baixue_imagery1,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+pdevlemon,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+l3s-dblp,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_503.
+Covid-on-the-Web,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+Qualité_de_l'air_dans_le_monde,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 5 listed dumps. Unverified sizes include No authoritative file size.
+iptc-newscodes,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 7 of 7 candidate links.
+Vyvasta,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 1 of 1 candidate links.
+EtymologicalDictionaryofLatin,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, http_404."
+EtymologicalDictionaryofLatin,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+prelex,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. http_404.
+open-data-thesaurus,image,0.06430868167202572,0.03215434083601286,refreshed,10 resources with image out of 311 resources.
+open-data-thesaurus,alternative_access_point,0.0,1.0,refreshed,"2 access methods verified. Confirmed methods are SPARQL, download."
+ocd,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. http_503.
+EGovOntology,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+EGovOntology,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+AIM,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_410.
+jp-textbook,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 1 of 4 candidate links. Probe errors include http_503.
+jp-textbook,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 2 listed dumps. Unverified sizes include http_503.
+Urban_Atlas_Dataset,metadata_lang,0.12,0.0,unverified,Metadata-language check could not verify a result. dns_failed. The endpoint is shared and this observation cannot be attributed to this dataset.
+Urban_Atlas_Dataset,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. dns_failed.
+betweenourworlds,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 42 of 42 candidate links.
+unodc,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. http_404.
+greekchildrensartmuseum,image_metadata,0.0,1.0,refreshed,"Found 1 image resources in dataset metadata. Checked 6 of 7 candidate links. Probe errors include dns_failed, http_404."
+ispra-lod-ron,data_lang,1.0,0.0,unverified,2 distinct tagged languages from 100 sampled labels. The endpoint is shared and this observation cannot be attributed to this dataset.
+ispra-lod-ron,metadata_lang,0.29,0.0,unverified,1304 of 4461 metadata triples had language tags. The endpoint is shared and this observation cannot be attributed to this dataset.
+ispra-lod-ron,dump_size,0.0,1.0,refreshed,"Verified sizes for 12 of 17 listed dumps. Smallest verified file is 371 bytes (0.00 GiB). Unverified sizes include HTML response for a dump URL, http_404."
+ispra-lod-ron,alternative_access_point,0.0,1.0,refreshed,"2 access methods verified. Confirmed methods are SPARQL, download."
+imagesnippets,data_lang,0.0,1.0,refreshed,1 distinct tagged languages from 100 sampled labels.
+imagesnippets,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+ESV,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+data-incubator-nasa,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+geospatialworld-net,image_metadata,0.0,1.0,refreshed,"Found 1 image resources in dataset metadata. Checked 1 of 3 candidate links. Probe errors include dns_failed, http_404."
+EO_metadata,metadata_lang,0.12,0.0,unverified,Metadata-language check could not verify a result. dns_failed. The endpoint is shared and this observation cannot be attributed to this dataset.
+EO_metadata,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. dns_failed.
+prelinger_archives,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+enslaved.org,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 2 of 2 candidate links.
+bpr,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. http_503.
+PubChem_RDF,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+Trelios,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 1 of 1 candidate links.
+ssf,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 3 of 3 candidate links. Probe errors include http_404.
+ssf,dump_size,0.0,1.0,refreshed,"Verified sizes for 1 of 1 listed dumps. Smallest verified file is 25,177,313 bytes (0.02 GiB)."
+NCMI-COVID-19,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+EOKP-Datasets,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+UniProt,dump_size,0.5,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include timeout.
+orkg,alternative_access_point,0.0,1.0,refreshed,"2 access methods verified. Confirmed methods are SPARQL, download."
+NLW,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, http_404."
+NLW,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+Hoa_Thinh_Phat,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 8 of 8 candidate links. Probe errors include ParseError.
+Hoa_Thinh_Phat,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 7 listed dumps. Unverified sizes include HTML response for a dump URL, No authoritative file size."
+dnb-gemeinsame-normdatei,dump_size,0.5,0.0,unverified,Verified sizes for 0 of 2 listed dumps. Unverified sizes include dns_failed.
+ASCDC-Tibetan-Audio-Archive,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_403.
+ASCDC-Tibetan-Audio-Archive,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. http_403.
+stw-thesaurus-for-economics,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+sec-rdfabout,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+ASCDC-_NTM-Formosan-Aborigines,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 2 listed dumps. Unverified sizes include http_403.
+ASCDC-_NTM-Formosan-Aborigines,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. http_403.
+baixue_composer,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+datos-bcn-cl,metadata_lang,0.36,0.0,unverified,Metadata-language check could not verify a result. timeout.
+datos-bcn-cl,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. timeout.
+SocialLink,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, dns_failed."
+lodac-bdls,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. http_500.
+webisalod,dump_size,0.0,1.0,refreshed,"Verified sizes for 2 of 2 listed dumps. Smallest verified file is 4,787 bytes (0.00 GiB)."
+webisalod,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+webisalod,alternative_access_point,0.0,1.0,refreshed,"2 access methods verified. Confirmed methods are SPARQL, download."
+varsha,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_403.
+Soil_maps,metadata_lang,0.12,0.0,unverified,Metadata-language check could not verify a result. dns_failed. The endpoint is shared and this observation cannot be attributed to this dataset.
+Soil_maps,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. dns_failed.
+oceandrilling-dbseabed,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+uriburner,image_metadata,1.0,0.0,unverified,Found 0 image resources in dataset metadata. Checked 0 of 2 candidate links. Probe errors include timeout.
+uriburner,data_lang,1.0,0.0,unverified,Data-language check could not verify a result. timeout.
+uriburner,metadata_lang,0.07,0.0,unverified,Metadata-language check could not verify a result. timeout.
+uriburner,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. timeout.
+data-bnf-fr,data_lang,0.0,1.0,refreshed,1 distinct tagged languages from 100 sampled labels.
+hito,data_lang,1.0,0.0,unverified,Data-language check could not verify a result. connection_failed.
+hito,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. connection_failed.
+hito,alternative_access_point,1.0,0.0,unverified,1 access methods verified. Confirmed methods are download.
+Upper_Ontology,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+Organchem-Data,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+dbpedia,video,0.0014851485148514852,0.0,unverified,Coverage could not be calculated. timeout. The bounded count also failed: timeout.
+dbpedia,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include HTML response for a dump URL.
+sanskrit-english-lexicon,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. ParseError.
+deutsche-nationalbibliografie-dnb,dump_size,0.5,0.0,unverified,Verified sizes for 0 of 5 listed dumps. Unverified sizes include dns_failed.
+ASCDC-AS-NTUE-School-Art-Textbooks,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 2 listed dumps. Unverified sizes include http_403.
+getty-aat,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. http_400.
+AugustiniConfessiones,dump_size,1.0,0.0,unverified,"Verified sizes for 0 of 2 listed dumps. Unverified sizes include HTML response for a dump URL, http_404."
+AugustiniConfessiones,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+SATAR_test,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+event-media,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 3 listed dumps. Unverified sizes include http_404.
+bncf-ns,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 17 listed dumps. Unverified sizes include HTML response for a dump URL.
+newborn-photography-maternity-photoshoot-shivani-goyal,dump_size,1.0,0.0,unverified,Verified sizes for 0 of 1 listed dumps. Unverified sizes include http_404.
+Fishery_Stock_Dataset,metadata_lang,0.12,0.0,unverified,Metadata-language check could not verify a result. dns_failed. The endpoint is shared and this observation cannot be attributed to this dataset.
+Fishery_Stock_Dataset,check_authentication,1.0,0.0,unverified,Anonymous SPARQL access could not be verified. dns_failed.
+podorozhnyk,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 1 of 2 candidate links. Probe errors include http_403.
+wikidata,image_metadata,0.0,1.0,refreshed,Found 1 image resources in dataset metadata. Checked 12 of 13 candidate links. Probe errors include too_many_redirects.
+wikidata,metadata_lang,0.0,0.85,refreshed,Language-tagged metadata statements: 517.
+wikidata,dump_size,1.0,0.0,refreshed,"Verified sizes for 4 of 4 listed dumps. Smallest verified file is 43,852,175,972 bytes (40.84 GiB)."
+wikidata,check_authentication,0.0,1.0,refreshed,A valid anonymous SPARQL query succeeded.
+wikidata,alternative_access_point,0.0,1.0,refreshed,"3 access methods verified. Confirmed methods are SPARQL, download, read API."
