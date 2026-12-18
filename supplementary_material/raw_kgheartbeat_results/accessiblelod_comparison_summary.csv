@@ -1,0 +1,83 @@
+scope,metric,statistic,value
+AccessibleLOD input,datasets,count,1683.0
+KGHeartBeat input,datasets,count,2101.0
+Matched,datasets,count,1681.0
+AccessibleLOD unmatched,datasets,count,2.0
+Maximum FAIR,datasets,count,87.0
+Both endpoints working,datasets,count,65.0
+Restricted FAIR cohort,datasets,count,65.0
+All matched,technical_accessibility_mean,count,1681.0
+All matched,technical_accessibility_mean,mean,0.10450392316978006
+All matched,technical_accessibility_mean,std,0.12343511679921655
+All matched,technical_accessibility_mean,min,0.0
+All matched,technical_accessibility_mean,25%,0.0
+All matched,technical_accessibility_mean,50%,0.1
+All matched,technical_accessibility_mean,75%,0.15
+All matched,technical_accessibility_mean,max,0.7600000001261213
+All matched,fair_accessibility,count,1681.0
+All matched,fair_accessibility,mean,0.6040452111838193
+All matched,fair_accessibility,std,0.14883574472254008
+All matched,fair_accessibility,min,0.0
+All matched,fair_accessibility,25%,0.5
+All matched,fair_accessibility,50%,0.5
+All matched,fair_accessibility,75%,0.75
+All matched,fair_accessibility,max,1.0
+All matched,human_centred_accessibility,count,1681.0
+All matched,human_centred_accessibility,mean,0.11201766836240933
+All matched,human_centred_accessibility,std,0.05432164879646855
+All matched,human_centred_accessibility,min,0.0
+All matched,human_centred_accessibility,25%,0.06666666666666667
+All matched,human_centred_accessibility,50%,0.10277777777777779
+All matched,human_centred_accessibility,75%,0.14444444444444446
+All matched,human_centred_accessibility,max,0.366870395177495
+Maximum FAIR,technical_accessibility_mean,count,87.0
+Maximum FAIR,technical_accessibility_mean,mean,0.5341505154988542
+Maximum FAIR,technical_accessibility_mean,std,0.10015235310754154
+Maximum FAIR,technical_accessibility_mean,min,0.3013229031343984
+Maximum FAIR,technical_accessibility_mean,25%,0.500156535417564
+Maximum FAIR,technical_accessibility_mean,50%,0.5104833487469861
+Maximum FAIR,technical_accessibility_mean,75%,0.6004888487944504
+Maximum FAIR,technical_accessibility_mean,max,0.7600000001261213
+Maximum FAIR,fair_accessibility,count,87.0
+Maximum FAIR,fair_accessibility,mean,1.0
+Maximum FAIR,fair_accessibility,std,0.0
+Maximum FAIR,fair_accessibility,min,1.0
+Maximum FAIR,fair_accessibility,25%,1.0
+Maximum FAIR,fair_accessibility,50%,1.0
+Maximum FAIR,fair_accessibility,75%,1.0
+Maximum FAIR,fair_accessibility,max,1.0
+Maximum FAIR,human_centred_accessibility,count,87.0
+Maximum FAIR,human_centred_accessibility,mean,0.19225660317852575
+Maximum FAIR,human_centred_accessibility,std,0.06872974605549811
+Maximum FAIR,human_centred_accessibility,min,0.04459401709401709
+Maximum FAIR,human_centred_accessibility,25%,0.1716390580708581
+Maximum FAIR,human_centred_accessibility,50%,0.19012198139471248
+Maximum FAIR,human_centred_accessibility,75%,0.22582382715677377
+Maximum FAIR,human_centred_accessibility,max,0.366870395177495
+Restricted FAIR cohort,technical_accessibility_mean,count,65.0
+Restricted FAIR cohort,technical_accessibility_mean,mean,0.5421992112726096
+Restricted FAIR cohort,technical_accessibility_mean,std,0.09992681887281629
+Restricted FAIR cohort,technical_accessibility_mean,min,0.3013229031343984
+Restricted FAIR cohort,technical_accessibility_mean,25%,0.500000718240365
+Restricted FAIR cohort,technical_accessibility_mean,50%,0.5509999999999999
+Restricted FAIR cohort,technical_accessibility_mean,75%,0.6180602021626307
+Restricted FAIR cohort,technical_accessibility_mean,max,0.7600000001261213
+Restricted FAIR cohort,fair_accessibility,count,65.0
+Restricted FAIR cohort,fair_accessibility,mean,1.0
+Restricted FAIR cohort,fair_accessibility,std,0.0
+Restricted FAIR cohort,fair_accessibility,min,1.0
+Restricted FAIR cohort,fair_accessibility,25%,1.0
+Restricted FAIR cohort,fair_accessibility,50%,1.0
+Restricted FAIR cohort,fair_accessibility,75%,1.0
+Restricted FAIR cohort,fair_accessibility,max,1.0
+Restricted FAIR cohort,human_centred_accessibility,count,65.0
+Restricted FAIR cohort,human_centred_accessibility,mean,0.215594457506672
+Restricted FAIR cohort,human_centred_accessibility,std,0.05250176553676354
+Restricted FAIR cohort,human_centred_accessibility,min,0.10281105895604568
+Restricted FAIR cohort,human_centred_accessibility,25%,0.18611111111111112
+Restricted FAIR cohort,human_centred_accessibility,50%,0.20519779319649226
+Restricted FAIR cohort,human_centred_accessibility,75%,0.24160787796637787
+Restricted FAIR cohort,human_centred_accessibility,max,0.366870395177495
+All matched,technical_accessibility_mean vs fair_accessibility,Spearman rho,0.7163874686127255
+All matched,technical_accessibility_mean vs human_centred_accessibility,Spearman rho,0.7618682438406469
+All matched,fair_accessibility vs human_centred_accessibility,Spearman rho,0.6085028061345535
